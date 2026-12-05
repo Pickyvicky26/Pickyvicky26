@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="140" viewBox="0 0 820 140">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#F2C811"><animate attributeName="stop-color" values="#F2C811;#00B4D8;#C77DFF;#F2C811" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#00B4D8"><animate attributeName="stop-color" values="#00B4D8;#C77DFF;#F2C811;#00B4D8" dur="6s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+  </defs>
+  <style>
+    .n{font:800 72px 'Segoe UI',Helvetica,Arial,sans-serif;fill:transparent;stroke:url(#g);stroke-width:2;
+       stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3s ease forwards,fill .8s 2.6s forwards}
+    .t{font:500 20px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#8b949e;opacity:0;animation:up .8s 3s forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes fill{to{fill:url(#g)}}
+    @keyframes up{to{opacity:1}}
+  </style>
+  <text class="n" x="50%" y="78" text-anchor="middle">Pradeep Rajora</text>
+  <text class="t" x="50%" y="122" text-anchor="middle">Power BI · Data Engineering · AI Agents</text>
+</svg>
